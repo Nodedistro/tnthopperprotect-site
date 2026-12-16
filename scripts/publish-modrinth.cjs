@@ -37,6 +37,7 @@ async function main() {
       version_number: version,
       changelog: `Minecraft ${minecraft} ${label} release.`,
       game_versions: [minecraft],
+      dependencies: [],
       loaders: [loader.toLowerCase()],
       version_type: 'release',
       status: 'listed',
