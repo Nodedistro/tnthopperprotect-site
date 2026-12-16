@@ -38,6 +38,7 @@ async function main() {
       changelog: `Minecraft ${minecraft} ${label} release.`,
       game_versions: [minecraft],
       dependencies: [],
+      featured: false,
       loaders: [loader.toLowerCase()],
       version_type: 'release',
       status: 'listed',
