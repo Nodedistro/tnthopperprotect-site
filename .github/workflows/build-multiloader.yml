@@ -5,10 +5,12 @@ on:
     branches: [main]
     paths:
       - 'multiloader/**'
+      - 'scripts/publish-modrinth.cjs'
       - '.github/workflows/build-multiloader.yml'
   pull_request:
     paths:
       - 'multiloader/**'
+      - 'scripts/publish-modrinth.cjs'
       - '.github/workflows/build-multiloader.yml'
   workflow_dispatch:
 
