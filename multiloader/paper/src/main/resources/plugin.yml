@@ -1,7 +1,7 @@
 name: TNTHopperProtect
-version: 4.0.0
+version: 4.1.0
 main: com.nodedistro.tnthopperprotect.paper.TNTHopperProtectPlugin
 description: Protects hopper minecarts from explosions while leaving normal block explosion damage intact.
 author: NodeDistro MC Plugins
 website: https://tnthopperprotect-site.nodedistro.com
-api-version: '26.1'
+api-version: '26.4'
