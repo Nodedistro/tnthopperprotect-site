@@ -39,10 +39,10 @@ jobs:
           java-version: '25'
           cache: gradle
 
-      - name: Set up Gradle 9.5
+      - name: Set up loader-specific Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.5.0'
+          gradle-version: ${{ matrix.loader == 'fabric' && '9.8.0' || '9.5.0' }}
 
       - name: Verify Gradle version
         run: gradle --version

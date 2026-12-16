@@ -42,11 +42,6 @@ processResources {
     }
 }
 
-loom {
-    mixin {
-        defaultRefmapName = 'tnthopperprotect.refmap.json'
-    }
-}
 
 tasks.register('prepareModrinthJar') {
     dependsOn tasks.named('jar')
